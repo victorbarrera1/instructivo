@@ -6,7 +6,7 @@ import { leerPlantilla, listarPlantillas } from './plantillas.js';
 import { revisarArchivo, revisarConvivencia } from './revisar.js';
 import { c, elegir, escribir, preguntar } from './terminal.js';
 
-export const VERSION = '0.0.0';
+export const VERSION = '0.1.0';
 
 const AYUDA = `instructivo: crea y revisa las instrucciones que leen los agentes de código.
 

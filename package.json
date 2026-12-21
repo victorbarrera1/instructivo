@@ -1,6 +1,6 @@
 {
   "name": "instructivo",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Crea y revisa AGENTS.md y CLAUDE.md para Claude Code, Codex y OpenCode, con preguntas simples y en español.",
   "type": "module",
   "bin": {
