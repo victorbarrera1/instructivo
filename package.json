@@ -1,0 +1,36 @@
+{
+  "name": "instructivo",
+  "version": "0.0.0",
+  "description": "Crea y revisa AGENTS.md y CLAUDE.md para Claude Code, Codex y OpenCode, con preguntas simples y en español.",
+  "type": "module",
+  "bin": {
+    "instructivo": "bin/instructivo.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "plantillas"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "python3 scripts/demo_gif.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "agents-md",
+    "claude-md",
+    "claude-code",
+    "codex",
+    "opencode",
+    "principiantes",
+    "espanol"
+  ],
+  "author": "Victor Barrera",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/victorbarrera1/instructivo.git"
+  }
+}
