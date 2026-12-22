@@ -4,6 +4,8 @@ Todos los cambios importantes de este proyecto se anotan aquí. El formato sigue
 
 ## [Sin publicar]
 
+## [0.1.1] - 2026-12-22
+
 ### Corregido
 
 - Al cortar la salida (por ejemplo con `| head`) ya no aparece un error EPIPE.
@@ -17,5 +19,6 @@ Todos los cambios importantes de este proyecto se anotan aquí. El formato sigue
 - Cuatro plantillas comentadas: página web, script de Python, app de Node y carpeta vacía.
 - No pisa archivos existentes salvo con `--forzar`.
 
-[Sin publicar]: https://github.com/victorbarrera1/instructivo/compare/v0.1.0...HEAD
+[Sin publicar]: https://github.com/victorbarrera1/instructivo/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/victorbarrera1/instructivo/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/victorbarrera1/instructivo/releases/tag/v0.1.0
